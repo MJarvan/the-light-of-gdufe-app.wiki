@@ -4,7 +4,9 @@ App name **The Light of Gdufe**
 
 Team 
 
-•	Team members: 冯宝佳(fengbaojia)
+•	Team members: 
+
+                      冯宝佳(fengbaojia)
 
                       苏铭杰(MJarvan)
 
@@ -14,7 +16,8 @@ Team
 
                       陈浩(ch666)
 
-•	
+•	Others
+
         Pictures: none 
 
         emails: mj.009@qq.com
@@ -38,7 +41,8 @@ Product Backlog
 
 Architecture & Design
 
-•	
+•	such as :+1: 
+
         1.推荐志愿者活动
 
         2.爱心捐款
