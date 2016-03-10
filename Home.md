@@ -1,6 +1,9 @@
 Welcome to the the-light-of-gdufe-app wiki!
+
 App name **The Light of Gdufe**
+
 Team 
+
 •	Team members: 冯宝佳,苏铭杰,梁凯铸,郑佳炀,陈浩.
 •	Pictures: none 
         emails: mj.009@qq.com
