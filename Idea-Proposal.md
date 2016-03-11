@@ -1,4 +1,4 @@
-Idea Proposal
+**Idea Proposal**
 
 1.What is the name of the app you want to develop? (Tentative name)
 
