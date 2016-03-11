@@ -37,7 +37,7 @@ Short description of the app
 
 Product Backlog
 
-•	志愿者管理
+•	志愿者及志愿者活动管理
 
 Architecture & Design
 
