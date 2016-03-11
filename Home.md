@@ -24,7 +24,7 @@ Team
 
         roles :scrum master: 冯宝佳
 
-               product owner: 冯宝佳
+               product owner: 郑佳炀
 
                developer: 冯宝佳,苏铭杰,梁凯铸,郑佳炀,陈浩.
 
@@ -36,6 +36,7 @@ Short description of the app
 [Idea Proposal](Idea Proposal)
 
 Product Backlog
+
 •	1.明确主题方向
 
 •	2.设置功能模块
