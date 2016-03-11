@@ -8,15 +8,15 @@ The Light of Gdufe
 
 ###	Team members: 
 
-                      冯宝佳(fengbaojia)
+        冯宝佳(fengbaojia)
 
-                      苏铭杰(MJarvan)
+        苏铭杰(MJarvan)
 
-                      梁凯铸(taoge525)
+        梁凯铸(taoge525)
 
-                      郑佳炀(ZJY661)
+        郑佳炀(ZJY661)
 
-                      陈浩(ch666)
+        陈浩(ch666)
 
 ###	Others
 
@@ -34,7 +34,7 @@ The Light of Gdufe
 
 ###	description:
 
-        广财之光是一个创新型移动互联网公益平台，致力于提升我校公益事业的透明度、便捷度、师生参与度，让师生都参与到公益之中。
+广财之光是一个创新型移动互联网公益平台，致力于提升我校公益事业的透明度、便捷度、师生参与度，让师生都参与到公益之中。
 
 ##• **Idea Proposal**
 
