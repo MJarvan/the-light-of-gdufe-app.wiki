@@ -41,7 +41,7 @@ Architecture & Design
 
 •	such as :+1: 
 
-        1.推荐志愿者活动
+        1.志愿者活动
 
         2.爱心捐款
 
