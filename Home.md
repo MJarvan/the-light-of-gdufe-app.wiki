@@ -1,12 +1,12 @@
 Welcome to the the-light-of-gdufe-app wiki!
 
-### **App name** 
+###• **App name** 
 
 The Light of Gdufe
 
-## **Team**
+##• **Team**
 
-#•	Team members: 
+#	Team members: 
 
                       冯宝佳(fengbaojia)
 
@@ -18,7 +18,7 @@ The Light of Gdufe
 
                       陈浩(ch666)
 
-#•	Others
+#	Others
 
         Pictures: none 
 
@@ -30,23 +30,23 @@ The Light of Gdufe
 
                developer: 冯宝佳,苏铭杰,梁凯铸,郑佳炀,陈浩.
 
-## **Short description of the app**
+##• **Short description of the app**
 
-#•	description:
+#	description:
 
         广财之光是一个创新型移动互联网公益平台，致力于提升我校公益事业的透明度、便捷度、师生参与度，让师生都参与到公益之中。
 
-## **Idea Proposal**
+##• **Idea Proposal**
 
 [Idea Proposal](Idea Proposal)
 
-## **Product Backlog**
+##• **Product Backlog**
 
 [Product Backlog](Product Backlog)
 
-## **Architecture & Design**
+##• **Architecture & Design**
 
-#•	such as :+1: 
+#	such as :+1: 
 
         1.志愿者活动
 
@@ -54,22 +54,22 @@ The Light of Gdufe
 
         3.社区交流
 
-## **Content**
+##• **Content**
 
-## **Sprint Planning**
+##• **Sprint Planning**
 
-## **Scrums**
+##• **Scrums**
 
-## **Demo & Retrospectives**
+##• **Demo & Retrospectives**
 
-## **Code**
+##• **Code**
 
-## **Testing**
+##• **Testing**
 
-## **Process description**
+##• **Process description**
 
-## **Communications**
+##• **Communications**
 
-## **Calendar**
+##• **Calendar**
 
-## **Tools**
+##• **Tools**
