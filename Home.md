@@ -36,7 +36,10 @@ Short description of the app
 [Idea Proposal](Idea Proposal)
 
 Product Backlog
-
+•	1.明确主题方向
+•	2.设置功能模块
+•	3.详细代码设计
+•	4.后期文档和维护
 •	志愿者及志愿者活动管理
 
 Architecture & Design
