@@ -2,9 +2,9 @@ Sprint goal
 
 List the US you will implement
 
-●	#US1 – Watch some colorful pictures
+●	#US1 – 寻找有关的志愿者图片
 
-●	#US2 – Touch the object to play the sound (name/color)
+●	#US2 – 设计app界面
 
 Label
 
@@ -14,54 +14,54 @@ Decompose each story into tasks
 
 ●	#US1
 
-○	#T1 – Choose the images (30~40) we will use and upload them into the system
+○	#T1 – 寻找30-40张广财大志愿者活动的图片
 
-○	#T2 - Display the image into the screen
+○	#T2 - 筛选后选择符合app的图片
 
-○	#T3 - Implement the slide function to change the pictures
+○	#T3 - 尝试将图片应用到app中
 
 ●	#US2
 
-○	#T4 - Assign a sound to an image
+○	#T4 - 浏览各种app界面，并设计初始草稿
 
-○	#T5 - Touch the image to play the sound
+○	#T5 - 利用代码实现界面
 
-○	#T6 - Show a message with the name of the object of the image
+○	#T6 - 尝试将图片与界面连接在一起
 
 Assign the tasks to dev
 
 ●	#T1
 
-○	Developer: Lucas
+○	Developer: 梁凯铸
 
-○	Time: 4 Hours
+○	Time: 1 Hour
 
 ●	#T2
 
-○	Developer: William
+○	Developer: 苏铭杰
 
-○	Time: 6 Hours (Implementation)
+○	Time: 1 Hour (Implementation)
 
 ●	#T3
 
-○	Developer: William
+○	Developer: 郑佳炀
 
-○	Time: 9 Hours  (Research + Implementation)
+○	Time: 3 Hours  (Research + Implementation)
 
 ●	#T4
 
-○	Developer: Eva
+○	Developer: 陈浩
 
-○	Time: 8 Hours
+○	Time: 2 Hours
 
 ●	#T5
 
-○	Developer: Eva
+○	Developer: all of us
 
-○	Time: 8 Hours
+○	Time: 10 Hours (Research + Implementation)
 
 ●	#T6
 
-○	Developer: Lucas
+○	Developer: all of us
 
-○	Time: 10 Hours (Research + Implementation)
+○	Time: 4 Hours 
