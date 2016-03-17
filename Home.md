@@ -58,6 +58,8 @@ The Light of Gdufe
 
 ##• **Sprint Planning**
 
+[Sprint goal 1](Sprint goal 1)
+
 ##• **Scrums**
 
 ### 2016/3/11 :
