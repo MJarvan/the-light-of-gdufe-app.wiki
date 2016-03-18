@@ -62,7 +62,9 @@ The Light of Gdufe
 
 ##• **Scrums**
 
-### 2016/3/11 :
+### 苏铭杰
+
+    2016/3/11 :
 
     1.What did I accomplished since the last Scrum?
 
@@ -76,7 +78,7 @@ The Light of Gdufe
 
     主题不明确，定位不清晰，功能划分不够细致。
 
-### 2016/3/18 :
+    2016/3/18 :
 
     1.What did I accomplished since the last Scrum?
 
