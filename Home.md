@@ -182,29 +182,34 @@ The Light of Gdufe
 
     2016/3/11 :
 
+    2016/3/11 :
+
     1.What did I accomplished since the last Scrum?
 
-    。
+    讨论确定了主题，完成功能的基本设想。
 
     2.What will I do until the next Scrum?
 
-    。
+    确定功能界面，安装基本软件，学习界面开发。
 
     3.What obstacles are impeding my progress?
 
-    。
+    主题不够明确，功能太冗杂。
 
     2016/3/18 :
 
     1.What did I accomplished since the last Scrum?
 
-    。
+    确定主题功能，开发的软件环境准备完毕，学习了基本界面开发。
 
     2.What will I do until the next Scrum?
 
-    。
+    完成界面设计，设计功能界面。
 
     3.What obstacles are impeding my progress?
+
+    软件的使用流程不够清晰，界面设计不够美观
+
 
 
 
