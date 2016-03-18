@@ -2,9 +2,9 @@ Sprint goal
 
 List the US you will implement
 
-●	#US1 – 作为一个用户，我想知道如何注册这个app
+●	#US1 – 作为一个用户，我想要注册和登陆app
 
-●	#US2 – 作为一个志愿者，我想知道如何参与到志愿活动中
+●	#US2 – 作为一个用户，我想要设置自己个人信息
 
 Label
 
@@ -22,7 +22,7 @@ Decompose each story into tasks
 
 ●	#US2
 
-○	#T4 - 建立志愿者活动的app界面
+○	#T4 - 建立志愿者个人信息的app界面
 
 ○	#T5 - 通过代码实现志愿者活动的开发
 
@@ -34,25 +34,25 @@ Assign the tasks to dev
 
 ○	Developer: 梁凯铸
 
-○	Time: 3 Hour
+○	Time: 5 Hour
 
 ●	#T2
 
 ○	Developer: 苏铭杰
 
-○	Time: 3 Hour (Implementation)
+○	Time: 5 Hour (Implementation)
 
 ●	#T3
 
 ○	Developer: 郑佳炀
 
-○	Time: 5 Hours  (Research + Implementation)
+○	Time: 8 Hours  (Research + Implementation)
 
 ●	#T4
 
 ○	Developer: 陈浩
 
-○	Time: 5 Hours
+○	Time: 8 Hours
 
 ●	#T5
 
@@ -64,4 +64,4 @@ Assign the tasks to dev
 
 ○	Developer: all of us
 
-○	Time: 4 Hours 
+○	Time: 15 Hours 
