@@ -2,9 +2,9 @@ Sprint goal
 
 List the US you will implement
 
-●	#US1 – 寻找有关的志愿者图片
+●	#US1 – 作为一个用户，我想知道如何注册这个app
 
-●	#US2 – 设计app界面
+●	#US2 – 作为一个志愿者，我想知道如何参与到志愿活动中
 
 Label
 
@@ -14,19 +14,19 @@ Decompose each story into tasks
 
 ●	#US1
 
-○	#T1 – 寻找30-40张广财大志愿者活动的图片
+○	#T1 – 学习app开发的登录界面
 
-○	#T2 - 筛选后选择符合app的图片
+○	#T2 - 浏览各种app界面，并设计初始草稿
 
-○	#T3 - 尝试将图片应用到app中
+○	#T3 - 利用代码实现界面
 
 ●	#US2
 
-○	#T4 - 浏览各种app界面，并设计初始草稿
+○	#T4 - 建立志愿者活动的app界面
 
-○	#T5 - 利用代码实现界面
+○	#T5 - 通过代码实现志愿者活动的开发
 
-○	#T6 - 尝试将图片与界面连接在一起
+○	#T6 - 检测并且调试代码
 
 Assign the tasks to dev
 
@@ -34,25 +34,25 @@ Assign the tasks to dev
 
 ○	Developer: 梁凯铸
 
-○	Time: 1 Hour
+○	Time: 3 Hour
 
 ●	#T2
 
 ○	Developer: 苏铭杰
 
-○	Time: 1 Hour (Implementation)
+○	Time: 3 Hour (Implementation)
 
 ●	#T3
 
 ○	Developer: 郑佳炀
 
-○	Time: 3 Hours  (Research + Implementation)
+○	Time: 5 Hours  (Research + Implementation)
 
 ●	#T4
 
 ○	Developer: 陈浩
 
-○	Time: 2 Hours
+○	Time: 5 Hours
 
 ●	#T5
 
