@@ -76,6 +76,20 @@ The Light of Gdufe
 
     主题不明确，定位不清晰，功能划分不够细致。
 
+### 2016/3/18 :
+
+    1.What did I accomplished since the last Scrum?
+
+    找到了志愿者的图片，并且学习了app框架代码的开发。
+
+    2.What will I do until the next Scrum?
+
+    实现app登录界面和基本ui框架。
+
+    3.What obstacles are impeding my progress?
+
+    界面美工没有想法。
+
 ##• **Demo & Retrospectives**
 
 ##• **Code**
