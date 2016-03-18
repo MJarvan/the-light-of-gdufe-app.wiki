@@ -78,4 +78,4 @@ The Light of Gdufe
 
 ##• **Tools**
 
-[用例图](用例图)
+[using case diagram](using case diagram)
