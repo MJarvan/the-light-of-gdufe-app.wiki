@@ -152,32 +152,32 @@ The Light of Gdufe
     部分界面设计出现问题。
 
 ### 冯宝佳
-
     2016/3/11 :
 
     1.What did I accomplished since the last Scrum?
 
-    。
+    和组员进行讨论确定开发应用的主题，讨论相关功能。
 
     2.What will I do until the next Scrum?
 
-    。
+    进行进一步的工作细化，设计合理的界面和框架。
 
     3.What obstacles are impeding my progress?
 
-    。
+    对主题的认识不够清晰，对功能细节的把握不够。
 
     2016/3/18 :
 
     1.What did I accomplished since the last Scrum?
 
-    。
+    开始着手进行平台的搭建，并开始进行设计和代码的工作。
 
     2.What will I do until the next Scrum?
 
-    。
+    和组员全力coding，完成第一个可运行版本。
 
     3.What obstacles are impeding my progress?
+    对开发不是很熟悉，需要加强对java的学习。
 
 ### 郑佳炀
 
