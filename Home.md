@@ -106,7 +106,7 @@ The Light of Gdufe
 
     3.What obstacles are impeding my progress?
 
-   app定位不清晰，对使用群体没有划分，功能划分不够细致。
+    app定位不清晰，对使用群体没有划分，功能划分不够细致。
 
     2016/3/18 :
 
@@ -149,9 +149,11 @@ The Light of Gdufe
     部分代码的实现。
 
     3.What obstacles are impeding my progress?
+
     部分界面设计出现问题。
 
 ### 冯宝佳
+
     2016/3/11 :
 
     1.What did I accomplished since the last Scrum?
@@ -177,11 +179,10 @@ The Light of Gdufe
     和组员全力coding，完成第一个可运行版本。
 
     3.What obstacles are impeding my progress?
+
     对开发不是很熟悉，需要加强对java的学习。
 
 ### 郑佳炀
-
-    2016/3/11 :
 
     2016/3/11 :
 
@@ -210,10 +211,6 @@ The Light of Gdufe
     3.What obstacles are impeding my progress?
 
     软件的使用流程不够清晰，界面设计不够美观
-
-
-
-
 
 ##• **Demo & Retrospectives**
 
