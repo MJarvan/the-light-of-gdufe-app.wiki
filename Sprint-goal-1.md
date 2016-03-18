@@ -66,9 +66,9 @@ Assign the tasks to dev
 
 ●	#T6
 
-○	Developer: all of us
+○	Developer: 陈浩
 
-○	Time: 15 Hours 
+○	Time: 3 Hours 
 
 ●	#T7
 
@@ -78,6 +78,6 @@ Assign the tasks to dev
 
 ●	#T8
 
-○	Developer: all of us
+○	Developer: 冯宝佳
 
-○	Time: 15 Hours 
+○	Time: 5 Hours 
