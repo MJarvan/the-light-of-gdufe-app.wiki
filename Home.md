@@ -98,15 +98,15 @@ The Light of Gdufe
 
     1.What did I accomplished since the last Scrum?
 
-    。
+    看视频学习安卓app入门知识，学习搭建安卓环境。
 
     2.What will I do until the next Scrum?
 
-    。
+    帮助队友app 登陆界面还有基本ui的美化、代码的完善。
 
     3.What obstacles are impeding my progress?
 
-    。
+    对软件操作的不熟悉，操作过程中莫名出现多个BUG。
 
     2016/3/18 :
 
