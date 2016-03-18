@@ -98,6 +98,20 @@ The Light of Gdufe
 
     1.What did I accomplished since the last Scrum?
 
+    主题的重新定位，帮助队友完善计划。
+
+    2.What will I do until the next Scrum?
+
+    完善自己的product backlog，和老师同学交流，准备学习app环境搭建。
+
+    3.What obstacles are impeding my progress?
+
+   app定位不清晰，对使用群体没有划分，功能划分不够细致。
+
+    2016/3/18 :
+
+    1.What did I accomplished since the last Scrum?
+
     看视频学习安卓app入门知识，学习搭建安卓环境。
 
     2.What will I do until the next Scrum?
@@ -107,19 +121,6 @@ The Light of Gdufe
     3.What obstacles are impeding my progress?
 
     对软件操作的不熟悉，操作过程中莫名出现多个BUG。
-
-    2016/3/18 :
-
-    1.What did I accomplished since the last Scrum?
-
-    。
-
-    2.What will I do until the next Scrum?
-
-    。
-
-    3.What obstacles are impeding my progress?
-
 
 ### 陈浩
 
