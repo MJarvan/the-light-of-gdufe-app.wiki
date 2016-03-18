@@ -128,27 +128,28 @@ The Light of Gdufe
 
     1.What did I accomplished since the last Scrum?
 
-    。
+    初步确定了主题，分析了部分功能构思。
 
     2.What will I do until the next Scrum?
 
-    。
+    确定app界面，并完成登录界面。
 
     3.What obstacles are impeding my progress?
 
-    。
+    部分功能不确定，对主题把握不够。
 
     2016/3/18 :
 
     1.What did I accomplished since the last Scrum?
 
-    。
+    完成了主界面的设计。
 
     2.What will I do until the next Scrum?
 
-    。
+    部分代码的实现。
 
     3.What obstacles are impeding my progress?
+    部分界面设计出现问题。
 
 ### 冯宝佳
 
