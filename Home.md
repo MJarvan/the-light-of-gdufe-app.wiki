@@ -62,7 +62,7 @@ The Light of Gdufe
 
 ##• **Scrums**
 
-
+[Scrums meetings](Scrums meetings)
 
 ##• **Demo & Retrospectives**
 
