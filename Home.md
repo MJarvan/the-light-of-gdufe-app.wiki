@@ -92,6 +92,122 @@ The Light of Gdufe
 
     界面美工没有想法。
 
+### 梁凯铸
+
+    2016/3/11 :
+
+    1.What did I accomplished since the last Scrum?
+
+    。
+
+    2.What will I do until the next Scrum?
+
+    。
+
+    3.What obstacles are impeding my progress?
+
+    。
+
+    2016/3/18 :
+
+    1.What did I accomplished since the last Scrum?
+
+    。
+
+    2.What will I do until the next Scrum?
+
+    。
+
+    3.What obstacles are impeding my progress?
+
+
+### 陈浩
+
+    2016/3/11 :
+
+    1.What did I accomplished since the last Scrum?
+
+    。
+
+    2.What will I do until the next Scrum?
+
+    。
+
+    3.What obstacles are impeding my progress?
+
+    。
+
+    2016/3/18 :
+
+    1.What did I accomplished since the last Scrum?
+
+    。
+
+    2.What will I do until the next Scrum?
+
+    。
+
+    3.What obstacles are impeding my progress?
+
+### 冯宝佳
+
+    2016/3/11 :
+
+    1.What did I accomplished since the last Scrum?
+
+    。
+
+    2.What will I do until the next Scrum?
+
+    。
+
+    3.What obstacles are impeding my progress?
+
+    。
+
+    2016/3/18 :
+
+    1.What did I accomplished since the last Scrum?
+
+    。
+
+    2.What will I do until the next Scrum?
+
+    。
+
+    3.What obstacles are impeding my progress?
+
+### 郑佳炀
+
+    2016/3/11 :
+
+    1.What did I accomplished since the last Scrum?
+
+    。
+
+    2.What will I do until the next Scrum?
+
+    。
+
+    3.What obstacles are impeding my progress?
+
+    。
+
+    2016/3/18 :
+
+    1.What did I accomplished since the last Scrum?
+
+    。
+
+    2.What will I do until the next Scrum?
+
+    。
+
+    3.What obstacles are impeding my progress?
+
+
+
+
 ##• **Demo & Retrospectives**
 
 ##• **Code**
