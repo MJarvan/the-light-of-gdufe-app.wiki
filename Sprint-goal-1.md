@@ -20,17 +20,15 @@ Decompose each story into tasks
 
 ○	#T3 - 利用代码实现界面
 
-○	#T4 - 建立用户名和密码的数据库
-
 ●	#US2
 
-○	#T5 - 建立志愿者个人信息的app界面
+○	#T4 - 建立志愿者个人信息的app界面
 
-○	#T6 - 建立志愿者个人信息的数据库
+○	#T5 - 建立志愿者个人信息的数据库
 
-○	#T7 - 通过代码实现志愿者活动的开发
+○	#T6 - 通过代码实现志愿者活动的开发
 
-○	#T8 - 检测并且调试代码，整合代码
+○	#T7 - 检测并且调试代码，整合代码
 
 Assign the tasks to dev
 
@@ -66,7 +64,7 @@ Assign the tasks to dev
 
 ●	#T6
 
-○	Developer: 陈浩
+○	Developer: 冯宝佳
 
 ○	Time: 3 Hours 
 
@@ -75,9 +73,3 @@ Assign the tasks to dev
 ○	Developer: all of us
 
 ○	Time: 15 Hours 
-
-●	#T8
-
-○	Developer: 冯宝佳
-
-○	Time: 5 Hours 
