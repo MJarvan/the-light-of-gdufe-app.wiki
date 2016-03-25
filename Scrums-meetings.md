@@ -138,11 +138,11 @@
 
     1.What did I accomplished since the last Scrum?
 
-    确定主题功能，开发的软件环境准备完毕，学习基本界面开发。
+    确定主题功能，开发的软件环境准备完毕，完成基本界面开发。
 
     2.What will I do until the next Scrum?
 
-        完成界面设计，完成登录界面功能。简单美化界面，补充登录界面细节。
+    补充登录界面细节，修改一些细节漏洞，完成登录界面
 
     3.What obstacles are impeding my progress?
 
