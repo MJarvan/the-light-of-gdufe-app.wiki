@@ -28,6 +28,20 @@
 
     界面美工没有想法。
 
+    2016/3/25 :
+
+    1.What did I accomplished since the last Scrum?
+
+    参与了app的基本界面开发,并且录制视频上传.
+
+    2.What will I do until the next Scrum?
+
+    实现app主界面和基本功能。
+
+    3.What obstacles are impeding my progress?
+
+    对app主界面的设计存有疑惑。
+
 ### 梁凯铸
 
     2016/3/11 :
