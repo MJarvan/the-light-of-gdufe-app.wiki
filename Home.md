@@ -68,6 +68,8 @@ The Light of Gdufe
 
 [视频解说](https://ke.xeonforce.com/index.php?share/file&user=525&sid=JRnGArgd )
 
+###建议下载观看
+
 ##• **Code**
 
 ##• **Testing**
