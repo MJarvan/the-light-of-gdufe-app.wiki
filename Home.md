@@ -66,6 +66,8 @@ The Light of Gdufe
 
 ##• **Demo & Retrospectives**
 
+[视频解说](https://ke.xeonforce.com/index.php?share/file&user=525&sid=JRnGArgd )
+
 ##• **Code**
 
 ##• **Testing**
