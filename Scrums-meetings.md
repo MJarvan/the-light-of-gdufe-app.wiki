@@ -71,6 +71,7 @@
     3.What obstacles are impeding my progress?
 
     对软件操作的不熟悉，操作过程中莫名出现多个BUG。
+
     2016/3/25 :
 
     1.What did I accomplished since the last Scrum?
