@@ -112,9 +112,9 @@
 
     对app剩下功能的实现和对整个app结构的优化。
 
-   3.What obstacles are impeding my progress?
+    3.What obstacles are impeding my progress?
 
-   在设计主界面的时候，对图片和整体设计的搭配出现分歧。
+    在设计主界面的时候，对图片和整体设计的搭配出现分歧。
 
 
 ### 冯宝佳
