@@ -147,6 +147,20 @@
 
     对开发不是很熟悉，需要加强对java的学习。
 
+   2016/3/25 :
+
+    1.What did I accomplished since the last Scrum?
+
+    参与了app的基本界面开发,完成第一个可运行版本，负责录制演示视频.
+
+    2.What will I do until the next Scrum?
+
+    进一步完善APP。
+
+    3.What obstacles are impeding my progress?
+
+    对APP代码的理解有些障碍。
+
 ### 郑佳炀
 
     2016/3/11 :
