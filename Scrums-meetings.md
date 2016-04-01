@@ -101,6 +101,7 @@
     3.What obstacles are impeding my progress?
 
     部分界面设计出现问题。
+
     2016/3/25 :
 
     1.What did I accomplished since the last Scrum?
