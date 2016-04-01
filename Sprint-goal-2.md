@@ -36,40 +36,40 @@ Assign the tasks to dev
 
 ○ Developer: 冯宝佳
 
-○ Time: 5 Hour
+○ Time: 6 Hour
 
 ● #T2
 
 ○ Developer: 梁凯铸
 
-○ Time: 5 Hour (Implementation)
+○ Time: 6 Hour (Implementation)
 
 ● #T3
 
 ○ Developer: 苏铭杰
 
-○ Time: 8 Hours (Research + Implementation)
+○ Time: 10 Hours (Research + Implementation)
 
 ● #T4
 
 ○ Developer: 冯宝佳
 
-○ Time: 8 Hours
+○ Time: 10 Hours
 
 ● #T5
 
 ○ Developer: 郑佳炀
 
-○ Time: 10 Hours (Research + Implementation)
+○ Time: 12 Hours (Research + Implementation)
 
 ● #T6
 
 ○ Developer: 陈浩
 
-○ Time: 3 Hours 
+○ Time: 5 Hours 
 
 ● #T7
 
 ○ Developer: all of us
 
-○ Time: 15 Hours 
+○ Time: 20 Hours 
