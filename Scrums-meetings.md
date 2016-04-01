@@ -71,6 +71,19 @@
     3.What obstacles are impeding my progress?
 
     对软件操作的不熟悉，操作过程中莫名出现多个BUG。
+    2016/3/25 :
+
+    1.What did I accomplished since the last Scrum?
+
+    参与了app的界面布局规划，以及工作燃尽图的上传
+
+    2.What will I do until the next Scrum?
+
+    寻找网上类似app的模板学习。
+
+    3.What obstacles are impeding my progress?
+
+    对app数据库的链接和数据保存感到困难。
 
 ### 陈浩
 
