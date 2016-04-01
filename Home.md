@@ -74,6 +74,8 @@ The Light of Gdufe
 
 ##• **Code**
 
+[code](https://github.com/MJarvan/the-light-of-gdufe-app)
+
 ##• **Testing**
 
 ##• **Process description**
