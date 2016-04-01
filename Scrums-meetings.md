@@ -101,6 +101,20 @@
     3.What obstacles are impeding my progress?
 
     部分界面设计出现问题。
+    2016/3/25 :
+
+    1.What did I accomplished since the last Scrum?
+
+    在app制作中参与了素材收集和界面设计，并参与完成了功能界面的开发.
+
+    2.What will I do until the next Scrum?
+
+    对app剩下功能的实现和对整个app结构的优化。
+
+   3.What obstacles are impeding my progress?
+
+   在设计主界面的时候，对图片和整体设计的搭配出现分歧。
+
 
 ### 冯宝佳
 
