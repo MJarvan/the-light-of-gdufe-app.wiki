@@ -176,3 +176,17 @@
     3.What obstacles are impeding my progress?
 
     软件的使用流程不够清晰，数据库未完善，界面设计不够美观
+
+    2016/3/25 :
+
+    1.What did I accomplished since the last Scrum?
+
+    设计开发主界面，规划功能界面
+
+    2.What will I do until the next Scrum?
+
+    建立数据库，存储信息，并关联app
+
+    3.What obstacles are impeding my progress?
+
+    app主界面还存在一些问题，部分功能未完善
