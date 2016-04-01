@@ -147,7 +147,7 @@
 
     对开发不是很熟悉，需要加强对java的学习。
 
-   2016/3/25 :
+    2016/3/25 :
 
     1.What did I accomplished since the last Scrum?
 
