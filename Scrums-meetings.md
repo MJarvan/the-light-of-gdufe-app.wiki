@@ -247,3 +247,17 @@
     3.What obstacles are impeding my progress?
 
     app主界面还存在一些问题，部分功能未完善
+
+2016/4/1 :
+
+    1.What did I accomplished since the last Scrum?
+
+    建立活动数据库，完善主界面设计，关联数据库。
+
+    2.What will I do until the next Scrum?
+
+    完善数据库，补充发布界面，补充活动细节。
+
+    3.What obstacles are impeding my progress?
+
+    设计个人信息的时候数据库出现一点问题，导致个人信息管理出现问题。外部链接不成功，需要改进
