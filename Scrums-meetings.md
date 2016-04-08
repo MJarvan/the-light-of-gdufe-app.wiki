@@ -100,6 +100,21 @@
 
     对app数据库的链接和数据保存感到困难。
 
+    2016/4/1 :
+
+    1.What did I accomplished since the last Scrum?
+
+    帮助设计app数据库对数据库的结构进行完善。
+
+    2.What will I do until the next Scrum?
+
+    从用户角度提出建议，完善app。
+
+    3.What obstacles are impeding my progress?
+
+    app的用户交流平台存在缺陷。
+
+
 ### 陈浩
 
     2016/3/11 :
