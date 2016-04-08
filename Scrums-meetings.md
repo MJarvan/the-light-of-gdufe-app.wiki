@@ -42,6 +42,20 @@
 
     对app主界面的设计存有疑惑。
 
+    2016/4/1 :
+
+    1.What did I accomplished since the last Scrum?
+
+    建立app数据库，并且重新设计了界面。
+
+    2.What will I do until the next Scrum?
+
+    完善app剩余的功能。
+
+    3.What obstacles are impeding my progress?
+
+    没有设计过app的交流平台模块。
+
 ### 梁凯铸
 
     2016/3/11 :
