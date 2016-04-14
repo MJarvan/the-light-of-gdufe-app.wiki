@@ -70,7 +70,9 @@ The Light of Gdufe
 
 ##• **Demo & Retrospectives**
 
-[视频解说](https://ke.xeonforce.com/index.php?share/file&user=525&sid=JRnGArgd )
+[视频解说1](https://ke.xeonforce.com/index.php?share/file&user=525&sid=JRnGArgd )
+
+[视频解说2](http://share.weiyun.com/6fe43f2124c32b0b447c029457ab60ce)
 
 (建议下载观看)
 
