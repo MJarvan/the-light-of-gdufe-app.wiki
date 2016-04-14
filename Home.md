@@ -46,6 +46,8 @@ The Light of Gdufe
 
 ##• **Architecture & Design**
 
+[Architecture](Architecture)
+
 ###	such as :+1: 
 
         1.发布志愿者活动
