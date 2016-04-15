@@ -194,7 +194,7 @@
 
     2.What will I do until the next Scrum?
 
-    继续完善app剩余的功能。
+    完成社区交流功能和对界面进行最后的优化。
 
     3.What obstacles are impeding my progress?
 
@@ -208,7 +208,7 @@
 
     2.What will I do until the next Scrum?
 
-    对app进行最后的完善。
+    对app进行最后的完善和功能检测。
 
     3.What obstacles are impeding my progress?
 
