@@ -173,6 +173,21 @@
 
     在设计主界面的时候，对图片和整体设计的搭配出现分歧。
 
+    2016/4/1 :
+
+    1.What did I accomplished since the last Scrum?
+
+    参与建立app数据库，对数据库属性进行补充。
+
+    2.What will I do until the next Scrum?
+
+    继续完善app剩余的功能。
+
+    3.What obstacles are impeding my progress?
+
+    数据库链接不够完善。
+
+
 
 ### 冯宝佳
 
