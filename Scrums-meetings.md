@@ -246,6 +246,34 @@
 
     对APP代码的理解有些障碍。
 
+    2016/4/1 :
+
+    1.What did I accomplished since the last Scrum?
+
+    完成demo2.
+
+    2.What will I do until the next Scrum?
+
+    进一步完善APP。
+
+    3.What obstacles are impeding my progress?
+
+    对某些功能的开发遇到障碍。
+
+    2016/4/8 :
+
+    1.What did I accomplished since the last Scrum?
+
+    帮助进行app架构的整改，完善业务逻辑。
+
+    2.What will I do until the next Scrum?
+
+    完成社区交流的功能。
+
+    3.What obstacles are impeding my progress?
+
+    一些功能的编码遇到障碍。
+
 ### 郑佳炀
 
     2016/3/11 :
