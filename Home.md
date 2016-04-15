@@ -48,15 +48,11 @@ The Light of Gdufe
 
 [Architecture](Architecture)
 
-###	such as :+1: 
+##• **Tools**
 
-        1.发布志愿者活动
+[using case diagram](using case diagram)
 
-        2.参与志愿者活动
-
-        3.社区交流平台
-
-##• **Content**
+[燃尽图](燃尽图)
 
 ##• **Sprint Planning**
 
@@ -81,17 +77,3 @@ The Light of Gdufe
 ##• **Code**
 
 [code](https://github.com/MJarvan/the-light-of-gdufe-app)
-
-##• **Testing**
-
-##• **Process description**
-
-##• **Communications**
-
-##• **Calendar**
-
-##• **Tools**
-
-[using case diagram](using case diagram)
-
-[燃尽图](燃尽图)
