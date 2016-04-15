@@ -127,7 +127,20 @@
     3.What obstacles are impeding my progress?
 
     app的用户交流平台存在缺陷。
+    
+    2016/4/8 :
 
+    1.What did I accomplished since the last Scrum?
+
+    帮忙组员完善了发布和领取功能。
+
+    2.What will I do until the next Scrum?
+
+    细化美化登陆界面。
+
+    3.What obstacles are impeding my progress?
+
+    社区交流功能还是没有想法存在缺陷。
 
 ### 陈浩
 
@@ -290,3 +303,17 @@
     3.What obstacles are impeding my progress?
 
     设计个人信息的时候数据库出现一点问题，导致个人信息管理出现问题。外部链接不成功，需要改进
+    
+    2016/4/8 :
+
+    1.What did I accomplished since the last Scrum?
+
+    编写发布任务，领取任务功能，建立活动数据库，实现主要功能。
+
+    2.What will I do until the next Scrum?
+  
+    修补主要功能，解决领取任务时偶尔存在的bug。完善各部分功能。
+
+    3.What obstacles are impeding my progress?
+
+    发布功能的上传照片出现问题 ，无法实现发布任务。
