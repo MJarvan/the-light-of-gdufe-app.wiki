@@ -56,7 +56,7 @@
 
     没有设计过app的交流平台模块。
 
-    2016/4/7 :
+    2016/4/8 :
 
     1.What did I accomplished since the last Scrum?
 
