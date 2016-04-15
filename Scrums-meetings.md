@@ -204,7 +204,7 @@
 
     1.What did I accomplished since the last Scrum?
 
-    参与了剩余功能的完善，参与了demo1的录制。
+    参与了剩余功能的完善，参与了demo2的录制。
 
     2.What will I do until the next Scrum?
 
