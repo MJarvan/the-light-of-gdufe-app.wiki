@@ -2,9 +2,9 @@ Sprint goal
 
 List the US you will implement
 
-● #US1 – 作为一个用户，我想要注册和登陆app
+● #US5 – 继续完善US3
 
-● #US2 – 作为一个用户，我想要设置自己个人信息
+● #US6 – 继续完善US4，新增取消活动
 
 Label
 
