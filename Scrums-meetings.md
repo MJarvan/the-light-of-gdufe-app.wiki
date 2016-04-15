@@ -56,6 +56,20 @@
 
     没有设计过app的交流平台模块。
 
+    2016/4/7 :
+
+    1.What did I accomplished since the last Scrum?
+
+    根据新的界面重新编写架构，完善了发布和领取功能。
+
+    2.What will I do until the next Scrum?
+
+    完成社区交流的功能。
+
+    3.What obstacles are impeding my progress?
+
+    社区交流功能不会设计。
+
 ### 梁凯铸
 
     2016/3/11 :
