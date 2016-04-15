@@ -64,6 +64,8 @@ The Light of Gdufe
 
 [Sprint goal 2](Sprint goal 2)
 
+[Sprint goal 3](Sprint goal 3)
+
 ##• **Scrums**
 
 [Scrums meetings](Scrums meetings)
