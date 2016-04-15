@@ -200,6 +200,20 @@
 
     数据库链接不够完善。
 
+    2016/4/8 :
+
+    1.What did I accomplished since the last Scrum?
+
+    参与了剩余功能的完善，参与了demo1的录制。
+
+    2.What will I do until the next Scrum?
+
+    对app进行最后的完善。
+
+    3.What obstacles are impeding my progress?
+
+    部分功能没有实现。
+
 
 
 ### 冯宝佳
