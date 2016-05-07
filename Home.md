@@ -48,12 +48,6 @@ The Light of Gdufe
 
 [Architecture](Architecture)
 
-##• **Tools**
-
-[using case diagram](using case diagram)
-
-[燃尽图](燃尽图)
-
 ##• **Sprint Planning**
 
 [Sprint goal 1](Sprint goal 1)
@@ -73,6 +67,12 @@ The Light of Gdufe
 [视频解说2](http://share.weiyun.com/6fe43f2124c32b0b447c029457ab60ce)
 
 (建议下载观看)
+
+##• **Tools**
+
+[using case diagram](using case diagram)
+
+[燃尽图](燃尽图)
 
 ##• **Code**
 
