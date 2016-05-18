@@ -74,6 +74,8 @@ The Light of Gdufe
 
 ##• **Tools**
 
+[用户手册](http://share.weiyun.com/69c88b9acc440d84c9837f35e38eed5c)
+
 [using case diagram](using case diagram)
 
 [燃尽图](燃尽图)
